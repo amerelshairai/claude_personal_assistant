@@ -1,37 +1,79 @@
-# Weekly Report — 2026-12-04
+# Weekly Review — 2026-12-04
 
-Scheduled weekly routine, repo-scoped (no Todoist/Calendar/GitHub access in this
-session — only `projects/`, `memory/active-projects.md`, and prior `reports/`).
+Week covered: Sun 2026-11-29 – Fri 2026-12-04 (Saturday 2026-12-05 hasn't happened yet —
+this routine fires every Friday 5pm Asia/Amman, one day before the week's weekend day).
 
-Week covered: Fri 2026-11-27 – Fri 2026-12-04.
+WEEK IN REVIEW
+- **Lindrize – First Client** (Todoist project; Amer's own first-paying-client push,
+  December goals: 200 leads, 20 Meets, 1–2 paying clients by Dec 31). Not listed in
+  `memory/active-projects.md` — found live in Todoist.
+  - Completed: "Approve 3 legal pages + send arabic-pages.md for proofreading" (done
+    Dec 2, 1 day late); "Decide: individual establishment or freelancer via JoFotara"
+    (done Nov 30, ~11 days late — was due Nov 19); "Walk-in visits: 5–6 agencies on
+    Wasfi At-Tall St with demo" (done Nov 30, ~9 days late — was due Nov 21).
+  - Not completed, now overdue: "Connect accounts + test lead-gen/email systems with
+    Claude" (due Dec 2, 2 days late); "Film 2-min demo video + upload to YouTube" (due
+    Dec 3, 1 day late); "Go live: email campaign, 10–15/day" (due today Dec 4 noon,
+    still open as of this report). The campaign go-live depends on the connect/test
+    task, which slipped first — one slip cascaded into the next.
+  - Recurring daily nudges (prayer check-ins, roleplay calls) completed on schedule
+    all week — no gaps there.
+- **🌙 30-Day Vacation** (old Claude Agent Engineering curriculum + freelance practice
+  tasks) — zero activity this week. ~25 one-off tasks remain open, all overdue since
+  Sep 19–Oct 16 (7–11 weeks stale now, untouched again).
+- **Wisal Retreats** (per `memory/active-projects.md`) — no Todoist or Calendar
+  activity found this week. State unchanged.
 
-COMPLETED
-- Nothing. `git log --since=2026-11-27` shows no commits touching `projects/`,
-  `memory/`, or `reports/`, and no file under `projects/` or `memory/` is newer
-  than last week's report. No genuinely settled work to report this week.
+ESTIMATE ACCURACY
+- UNKNOWN — no Duration/effort field is set on any task, completed or open, returned
+  for this week. Can't compute a planned-vs-actual hour gap from Todoist data.
+- Qualitative signal only: the email-campaign slip traces to a real dependency chain
+  (connect/test task slipped 2 days → campaign slipped same day), not a bare
+  estimate miss.
 
-IN PROGRESS
-- Lead-gen AI system — Wisal Retreats — WAITING_FOR_CLIENT. Unchanged since
-  2026-08-19 per `memory/active-projects.md` (now over 3.5 months stale).
+CAPACITY UTILIZATION
+- Calendar (Nov 29–Dec 4) shows only fixed recurring commitments: University Sun–Wed
+  11:30–14:30, Club Sun/Tue/Thu 17:00–21:00. No other events — no work blocks, no
+  client meetings.
+- Available (per `memory/user.md` day-type baseline, Sun–Fri only since Saturday
+  hasn't happened): Sun 3.5h + Mon 6.5h + Tue 3.5h + Wed 3.5h + Thu 3.5h + Fri 5h
+  (admin/review only) ≈ **25.5h**.
+- Required: UNKNOWN — no effort estimates exist in Todoist to sum. 3 of 3 dated
+  deliverables due this week slipped, which is itself evidence of overload or
+  under-scoping even without an hour figure.
 
-BLOCKED
-- Wisal Retreats — blocked on Mohammed's answers to the open questions in the
-  intelligence package (definition of "high-value lead," message volume, what
-  "contact them" means, WhatsApp Business status). No update recorded this week.
+CLIENT STATUS
+- Wisal Retreats — `WAITING_FOR_CLIENT`, unchanged. Memory entry is now 107 days
+  stale (last updated 2026-08-19); no corroborating activity this week.
+- Gap: Amer's actual primary objective this month — Lindrize – First Client (Dec 31
+  deadline) — has no entry in `memory/active-projects.md` or `memory/clients.md`.
+  Independently flagged by a separate report committed earlier today and confirmed
+  here from live Todoist data.
+- ASSUMED, unconfirmed: task text references a "Darb Al-Yasmeen runbook" (source for
+  the demo-video script) and an "Al Ghazal" MCP-server build (reads like a training
+  exercise, not a live client). Neither appears in `memory/clients.md` — not
+  asserting either is an active engagement.
 
-NEEDS YOU
-- `memory/active-projects.md` is stale — still lists only Wisal Retreats,
-  unchanged for 5 consecutive weekly reports now (flagged since at least
-  2026-11-06). A prior full review (with Todoist/Calendar access) found a
-  "Lindrize – First Client" engagement active outside this repo but never
-  added here. This routine has no Todoist/Calendar access to verify current
-  status itself — confirm the real client roster so this file reflects it.
-- No activity recorded in this repo for any engagement this week — confirm
-  whether real-world work happened that simply wasn't logged here.
-- Duplicate scheduled routine, still unresolved (flagged repeatedly since
-  2026-11-06): a separate "Weekly Review" routine with fuller Todoist/
-  Calendar/GitHub access covers the same weekly slot. Confirm whether one
-  should be disabled or both should keep running with distinct scopes.
+NEXT WEEK
+- Fixed: University Sun–Wed (Dec 6–9) 11:30–14:30; Club Sun/Tue/Thu (Dec 6, 8, 10)
+  17:00–21:00. No other calendar events observed through Dec 11.
+- Carrying over: the 3 slipped Lindrize deliverables (now overdue); ~25 stale
+  30-Day-Vacation tasks (7–11 weeks overdue, untouched again); the new "Weekly
+  rhythm (5–31 Dec)" recurring series already loaded in Todoist (leads review,
+  calling blocks, content filming/editing, Instagram DMs, follow-ups, Thu review).
+- Risk: the website DNS/launch task due Dec 8 touches live DNS/email records (its
+  own notes say "leave every email record untouched," verify mailbox still
+  sends/receives) — treat as a careful, test-before-commit change, not routine.
+  The Dec 31 December-goals deadline (27 days left) is at risk: this week's
+  slippage hit exactly the 3 tasks that feed the lead-gen funnel.
 
-CHANGED
-- None.
+NOTE — scheduling conflict found while compiling this report
+A second "weekly review" cloud routine (repo-scoped only, no Todoist/Calendar/GitHub
+write access) fired for this same Friday slot and had already committed its own
+report to this exact filename before this run started (commit `af1b9c8`, left on a
+detached HEAD, never merged to master or pushed). This run fast-forwarded master to
+include that commit, then overwrote the file with this fuller version — nothing was
+lost, but the two routines are colliding on the same output path. That other
+report says this has recurred weekly since at least 2026-11-06. Recommend disabling
+one of the two routines, or giving them distinct filenames, so they stop racing each
+other.
