@@ -5,6 +5,23 @@ Routine fired 2026-12-25 ~14:02 UTC (17:02 Asia/Amman) against the "Weekly Revie
 schedule (target 14:00 UTC / 17:00 Amman) — within normal tolerance, treated as a full-week
 close, not a partial snapshot.
 
+## DUPLICATE ROUTINE RUN — CONFIRMED THIS WEEK
+
+- **OBSERVED**: a second instance of this same weekly-review routine fired at the same
+  2026-12-25 slot and pushed its own `reports/2026-12-25-weekly-review.md` to `origin/master`
+  (commit `299c0ce`) before this session could push. That instance had **no Todoist or Calendar
+  connector** available — only Gmail and the repo — and its entire report is `UNKNOWN` for
+  anything requiring live data. This session's git push was rejected as a result (`fetch first`),
+  which is how the collision surfaced.
+- This confirms, rather than just suspects, what last week's review (2026-12-18) flagged as
+  **UNKNOWN**: two separate triggers appear to be firing for the same Friday-5pm-Amman slot, and
+  at least one of them is missing its Todoist/Calendar connectors entirely.
+- **Needs you**: consolidate to a single scheduled trigger for this routine, and check why one
+  instance lacks Todoist/Calendar access — otherwise this report quality will keep depending on
+  which of the two instances happens to win the race and reach `origin/master` last.
+- This report (the one you're reading) is the data-complete version, merged on top of the
+  connector-less one so neither commit is lost from history.
+
 ## WEEK IN REVIEW
 
 - **OBSERVED** (Todoist `find-completed-tasks`, 2026-12-19→2026-12-25): **20 tasks completed**,
@@ -77,16 +94,6 @@ close, not a partial snapshot.
   with a Dec 31 deadline (~6 days out as of today) and a 20-item overdue backlog inside it.
   Recommend adding it to the index with current state, and using today's review slot to formally
   triage the 47-item overdue backlog before planning next week.
-
-## STRANDED-COMMIT ISSUE FROM LAST WEEK — STATUS
-
-- Last week's review flagged a stranded detached-HEAD commit and asked Amer to check whether two
-  cron triggers are colliding on this Friday slot. **OBSERVED** this run: the repo's working tree
-  was clean, `HEAD`, local `master`, and `origin/master` all pointed at the same commit
-  (`e1856b0`, last week's merged review) when this session started — no new duplicate or
-  stranded commit appeared this time. `CronList` still only shows jobs this session created (none
-  — "No scheduled jobs"), so the underlying trigger-config question from last week remains
-  **UNKNOWN** from here; it still needs Amer to check the schedule configuration directly.
 
 ## NEXT WEEK
 
